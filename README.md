@@ -4,8 +4,6 @@
 前端是 Vue，伺服器可以跑在 Node 或 Cloudflare Workers 上， 媒體放在任何 S3 相容的儲存。
 本專案與原站無關，未獲其授權或背書；「kekeke」是原站的名稱與商標，見 `NOTICE`。
 
-Demo：https://kekeke.ing-studio.work （資料會不定期清空）
-
 ## Run locally
 
 Docker with Compose is all you need for this path. Without Docker: Node 24 and pnpm (`corepack enable`).
